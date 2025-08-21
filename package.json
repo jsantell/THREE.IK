@@ -4,6 +4,7 @@
   "description": "inverse kinematics for three.js",
   "main": "./build/three-ik.js",
   "module": "./build/three-ik.module.js",
+  "types": "types/index.d.ts",
   "scripts": {
     "build": "rollup -c",
     "watch": "rollup -c -w",
@@ -33,8 +34,14 @@
     "three.js"
   ],
   "peerDependencies": {
-    "three": "*"
+    "three": "^0.179.1"
   },
   "repository": "https://github.com/jsantell/THREE.IK",
-  "dependencies": {}
+  "'files": [
+    "build'",
+    "src'",
+    "types'",
+    "README.md'",
+    "LICENSE'"
+  ]
 }
